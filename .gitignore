@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# TensorFlow
+*.h5
+*.pb
+*.ckpt
+checkpoint
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Output files (ignorar imágenes pero permitir README)
+output/*.png
+output/*.jpg
+output/*.jpeg
+*.png
+*.jpg
+*.jpeg
+!output/README.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

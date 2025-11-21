@@ -1,0 +1,7 @@
+*.md
+.git
+venv
+__pycache__
+*.pyc
+*.png
+output/

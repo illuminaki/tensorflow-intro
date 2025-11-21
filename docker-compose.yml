@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  tensorflow-demo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tensorflow-demo:latest
+    container_name: tensorflow-demo
+    volumes:
+      # Montar volumen para guardar las visualizaciones generadas
+      - ./output:/app/output
+    environment:
+      - MPLBACKEND=Agg  # Backend de matplotlib para entornos sin display
+    command: python demo_simple.py
